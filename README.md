@@ -12,6 +12,14 @@ Team project (4 students) developed in 2022 for the **Integrator Project V** cou
 
 Pneumatic positioners are light, clean, cheap and easy to maintain, but hard to control because of air compressibility and strong nonlinearities, such as the dead zone of the proportional valve. The goal was to position the piston at a given reference and supervise the process in real time.
 
+### My contributions
+
+I was responsible for the **system identification** and the **controller design**:
+
+- processed the open-loop and closed-loop experiments in MATLAB;
+- implemented the integrator and Shamsuzzoha and Skogestad identification methods and selected the best models;
+- designed the P, PI and PID controllers by direct synthesis and analytical design (pole placement), and evaluated them in closed-loop tests on the bench.
+
 > **Resumo em português:** projeto em equipe da disciplina de Projeto Integrador V (Engenharia Mecatrônica, IFSC, 2022). Controle de posição de um cilindro pneumático com válvula proporcional: identificação do sistema no MATLAB, projeto de controladores P, PI e PID e sistema supervisório no Elipse E3 conectado ao LabVIEW via Modbus.
 
 ## System
@@ -103,5 +111,5 @@ MATLAB · LabVIEW · Elipse E3 · Modbus · NI myDAQ
 
 ## Author
 
-**Iasmin Bordin**, Mechatronics Engineer (IFSC), as part of a team of four students.
+**Iasmin Bordin**, Mechatronics Engineer (IFSC), responsible for system identification and controller design in a team of four students.
 [LinkedIn](https://www.linkedin.com/in/iasmin-bordin-b38487222/)
