@@ -97,8 +97,6 @@ servopneumatic-position-control/
     └── images/                                  # Photos, diagrams and result plots
 ```
 
-The MATLAB scripts expect the experiment files (`Tempo_Exp.mat`, `Pos_Exp.mat`, `Pos_MF_SS.txt`) recorded on the bench, which are not included.
-
 ## Tools
 
 MATLAB · LabVIEW · Elipse E3 · Modbus · NI myDAQ
